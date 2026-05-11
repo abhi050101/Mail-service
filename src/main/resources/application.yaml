@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: mail-service
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: geoleonardo18@gmail.com
+    password: bweayldgnqoshrvj
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
